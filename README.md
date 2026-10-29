@@ -15,6 +15,16 @@ I bring 15+ years of healthcare and military operations experience to data and v
 | [Tableau Sales Dashboard](https://github.com/Cameron-Batts/Tableau-Sales-Dashboard) | Tableau, Python | Packaged workbooks, source-data checks and sales/profitability reporting. |
 | [Airline Refund LLM Evaluation](https://github.com/Cameron-Batts/Airline-Refund-LLM-Evaluation) | Python, LLM evaluation | An adapted evaluation workflow for policy compliance, output formatting and prompt-injection behavior on fictional cases. |
 
+## Repository guide
+
+[Browse the repository guide](REPOSITORY_GUIDE.md) for applied projects, analytics, learning exercises and reference forks.
+
+### Applied AI projects
+
+- [VibeFinder](https://github.com/Cameron-Batts/vibefinder-applied-ai): explainable recommendations with integrated reliability checks.
+- [DocuBot](https://github.com/Cameron-Batts/ai110-module4tinker-docubot-starter): heading-aware retrieval and evidence evaluation.
+- [BugHound](https://github.com/Cameron-Batts/ai110-module5tinker-bughound-starter): reviewed code proposals and conservative static safeguards.
+
 ## Skills
 
 - **Visualization and BI:** Power BI, Tableau, SAS Viya Visual Analytics, Excel
