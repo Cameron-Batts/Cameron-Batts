@@ -8,7 +8,7 @@ Healthcare operations manager, U.S. Air Force. I lead 120 staff and a $44M budge
 
 | Project | Tools | What it shows |
 | --- | --- | --- |
-| [ED Wait Times Across U.S. Hospitals](https://github.com/Cameron-Batts/Cameron-Batts.github.io/tree/main/healthcare-ed-throughput) | SQL (SQLite) | CMS data for 4,081 hospitals. The slowest quarter of EDs lose 4.2x more patients before they are seen, and mental health patients spend a median 247 minutes in the ED versus 157. [View analysis](https://cameron-batts.github.io/healthcare_ed_throughput.html) |
+| [ED Wait Times Across U.S. Hospitals](https://github.com/Cameron-Batts/ED-Wait-Times-SQL) | SQL (SQLite) | CMS data for 4,081 hospitals. The slowest quarter of EDs lose 4.2x more patients before they are seen, and mental health patients spend a median 247 minutes in the ED versus 157. [View analysis](https://cameron-batts.github.io/healthcare_ed_throughput.html) |
 | [Healthcare Operations & Workforce Dashboard](https://github.com/Cameron-Batts/Power-BI-Healthcare-Operations) | Power BI | Staffing coverage, qualifications, personnel movement and access-to-care reporting for a hospital. [View report](https://cameron-batts.github.io/powerbi_healthcare_operations.html) |
 | [Retail Sales Analysis](https://github.com/Cameron-Batts/Retail-Sales-Analysis) | Python, pandas | Rolls 421K department-week records up to store-week sales and compares store types. |
 | [Bank Marketing Prediction](https://github.com/Cameron-Batts/Bank-Marketing-Prediction) | Python, scikit-learn | Picks a campaign model by expected payoff instead of accuracy. The tuned random forest came out on top. |
