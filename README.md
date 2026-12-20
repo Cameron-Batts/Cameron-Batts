@@ -8,7 +8,7 @@ Healthcare operations manager, U.S. Air Force. I lead 120 staff and a $44M budge
 
 | Project | Tools | What it shows |
 | --- | --- | --- |
-| [Healthcare Operations & Workforce Dashboard](https://github.com/Cameron-Batts/Power-BI-Healthcare-Operations) | Power BI | Staffing coverage, qualifications, personnel movement and access-to-care reporting for a hospital. [View report](https://cameron-batts.github.io/powerbi_healthcare_operations.html) |
+| [Healthcare Operations & Workforce Dashboard](https://cameron-batts.github.io/powerbi_healthcare_operations.html) | Power BI | Staffing coverage, qualifications, personnel movement and access-to-care reporting for a hospital, shown with synthetic data. |
 | [Retail Sales Analysis](https://github.com/Cameron-Batts/Retail-Sales-Analysis) | Python, pandas | Rolls 421K department-week records up to store-week sales and compares store types. |
 | [Bank Marketing Prediction](https://github.com/Cameron-Batts/Bank-Marketing-Prediction) | Python, scikit-learn | Picks a campaign model by expected payoff instead of accuracy. The tuned random forest came out on top. |
 | [Tableau Sales Dashboard](https://github.com/Cameron-Batts/Tableau-Sales-Dashboard) | Tableau | Regional sales, category trends and customer profitability across $2.3M in orders. |

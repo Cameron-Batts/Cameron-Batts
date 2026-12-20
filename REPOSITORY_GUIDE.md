@@ -40,7 +40,7 @@ A curated map of public repositories. Portfolio entries, learning exercises and 
 | [Movie-Review-Sentiment-BERT](https://github.com/Cameron-Batts/Movie-Review-Sentiment-BERT) | Comparing Naive Bayes, logistic regression, and fine-tuned BERT for binary sentiment classification of Rotten Tomatoes movie reviews. |
 | [Multiclass-Sentiment-Classification](https://github.com/Cameron-Batts/Multiclass-Sentiment-Classification) | Python NLP pipeline comparing Naive Bayes, logistic regression, and TextBlob for three-class sentiment classification across 40,000 social-media posts. |
 | [NYC-Flight-Delay-Analysis](https://github.com/Cameron-Batts/NYC-Flight-Delay-Analysis) | Weather and delay analysis across 336K NYC flights using nycflights13 data. |
-| [Power-BI-Healthcare-Operations](https://github.com/Cameron-Batts/Power-BI-Healthcare-Operations) | Power BI healthcare workforce and access-to-care reporting, with metric definitions and verification limits. |
+| [Power-BI-Healthcare-Operations](https://cameron-batts.github.io/powerbi_healthcare_operations.html) | Power BI healthcare workforce and access-to-care reporting, shown with synthetic data. |
 | [Regression-Classification-Metrics](https://github.com/Cameron-Batts/Regression-Classification-Metrics) | Linear and logistic regression with classification metrics applied to advertising and banking data. |
 | [Retail-Sales-Analysis](https://github.com/Cameron-Batts/Retail-Sales-Analysis) | EDA and GroupBy analysis across 45 stores to surface performance differences by type and size. |
 | [SAS-Customer-Retail-Analysis](https://github.com/Cameron-Batts/SAS-Customer-Retail-Analysis) | SAS Viya geographic analysis of 8.3K European customers and 396K in retail sales. |
