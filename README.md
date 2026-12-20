@@ -30,4 +30,4 @@ More projects, including SAS Viya reports and Python apps, are listed in the [re
 - MBA, University of Illinois, Gies College of Business
 - BA Healthcare Administration, Ashford University
 - Project Management Professional (PMP), 2026
-- SAS Certified Specialist: Visual Analytics for SAS Viya, 2026
+- SAS Certified Specialist: Visual Business Analytics Using SAS Viya, 2026
