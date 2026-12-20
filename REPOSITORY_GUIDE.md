@@ -67,16 +67,6 @@ A curated map of public repositories. Portfolio entries, learning exercises and 
 | [bytebites_tinker_activity](https://github.com/Cameron-Batts/bytebites_tinker_activity) | Python customer, menu and order models with category filtering, popularity sorting and regression tests. |
 | [introduction-to-github](https://github.com/Cameron-Batts/introduction-to-github) | Get started using GitHub in less than an hour. |
 | [python-primer](https://github.com/Cameron-Batts/python-primer) | Code Path Primer |
-| [skills-code-with-codespaces](https://github.com/Cameron-Batts/skills-code-with-codespaces) | Exercise: Code with Codespaces |
-| [skills-communicate-using-markdown](https://github.com/Cameron-Batts/skills-communicate-using-markdown) | Exercise: Communicate using Markdown |
-| [skills-customize-your-github-copilot-experience](https://github.com/Cameron-Batts/skills-customize-your-github-copilot-experience) | Exercise: Customize Your GitHub Copilot Experience |
-| [skills-getting-started-with-github-copilot](https://github.com/Cameron-Batts/skills-getting-started-with-github-copilot) | Exercise: Get started using GitHub Copilot |
-| [skills-github-pages](https://github.com/Cameron-Batts/skills-github-pages) | Exercise: Create a site or blog from your GitHub repositories with GitHub Pages |
-| [skills-introduction-to-git](https://github.com/Cameron-Batts/skills-introduction-to-git) | Exercise: Introduction to Git |
-| [skills-introduction-to-github](https://github.com/Cameron-Batts/skills-introduction-to-github) | My clone repository |
-| [skills-introduction-to-repository-management](https://github.com/Cameron-Batts/skills-introduction-to-repository-management) | Exercise: introduction to repository management |
-| [skills-resolve-merge-conflicts](https://github.com/Cameron-Batts/skills-resolve-merge-conflicts) | Exercise: Resolve Merge Conflicts |
-| [skills-review-pull-requests](https://github.com/Cameron-Batts/skills-review-pull-requests) | Exercise: Review pull requests |
 
 ## Reference forks
 
