@@ -1,6 +1,6 @@
 # Cameron Batts
 
-Healthcare operations manager, U.S. Air Force. I lead 120 staff and a $44M budget, and I've delivered $1.1M in savings. I use Power BI, Tableau, SAS and Python to turn operational data into reporting for staffing, process and performance decisions.
+Healthcare operations manager, U.S. Air Force. I lead 120 staff and a $44M budget, and I've delivered $1.1M in savings. I use SQL, Power BI, Tableau, SAS and Python to turn operational data into reporting for staffing, process and performance decisions.
 
 [Portfolio](https://cameron-batts.github.io) · [LinkedIn](https://www.linkedin.com/in/cameron-batts)
 
@@ -9,6 +9,7 @@ Healthcare operations manager, U.S. Air Force. I lead 120 staff and a $44M budge
 | Project | Tools | What it shows |
 | --- | --- | --- |
 | [Healthcare Operations & Workforce Dashboard](https://cameron-batts.github.io/powerbi_healthcare_operations.html) | Power BI | Staffing coverage, qualifications, personnel movement and access-to-care reporting for a hospital, shown with synthetic data. |
+| [Emergency Department Wait Times](https://github.com/Cameron-Batts/ED-Wait-Times-SQL) | SQL, SQLite | CMS data from 4,081 U.S. hospitals. In the slowest quarter of EDs, patients left before being seen at 4.2 times the rate of the fastest quarter. |
 | [Retail Sales Analysis](https://github.com/Cameron-Batts/Retail-Sales-Analysis) | Python, pandas | Rolls 421K department-week records up to store-week sales and compares store types. |
 | [Bank Marketing Prediction](https://github.com/Cameron-Batts/Bank-Marketing-Prediction) | Python, scikit-learn | Picks a campaign model by expected payoff instead of accuracy. The tuned random forest came out on top. |
 | [Tableau Sales Dashboard](https://github.com/Cameron-Batts/Tableau-Sales-Dashboard) | Tableau | Regional sales, category trends and customer profitability across $2.3M in orders. |

@@ -30,6 +30,7 @@ A curated map of public repositories. Portfolio entries, learning exercises and 
 | [Bank-Marketing-Prediction](https://github.com/Cameron-Batts/Bank-Marketing-Prediction) | Random Forest model optimizing marketing profit from bank term deposit campaign data. |
 | [Benford-Iran-Election](https://github.com/Cameron-Batts/Benford-Iran-Election) | Benford's Law analysis of 2009 Iranian election vote totals using chi-squared testing. |
 | [Book-Topic-Modeling-and-Financial-NER](https://github.com/Cameron-Batts/Book-Topic-Modeling-and-Financial-NER) | Python NLP project exploring LDA topic modeling across 16,559 book summaries and spaCy entity extraction from 4,846 financial-news sentences. |
+| [ED-Wait-Times-SQL](https://github.com/Cameron-Batts/ED-Wait-Times-SQL) | SQL analysis of CMS emergency department wait times across 4,081 U.S. hospitals. |
 | [Financial-Sentiment-BERT-Finetuning](https://github.com/Cameron-Batts/Financial-Sentiment-BERT-Finetuning) | Comparing traditional classifiers, pretrained BERT, frozen-layer training, and full BERT fine-tuning for financial-news sentiment classification. |
 | [Housing-Outlier-Regression](https://github.com/Cameron-Batts/Housing-Outlier-Regression) | Outlier screening, regression diagnostics and a hypothetical replacement scenario on Ames housing data in R. |
 | [Housing-Price-Timeseries](https://github.com/Cameron-Batts/Housing-Price-Timeseries) | ARIMA and VAR time series forecasting of U.S. home prices using FRED data. |
